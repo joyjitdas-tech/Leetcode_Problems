@@ -206,6 +206,7 @@
 | [0735-asteroid-collision](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0853-car-fleet) |
+| [0897-increasing-order-search-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0897-increasing-order-search-tree) |
 ## Design
 |  |
 | ------- |
@@ -276,6 +277,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0700-search-in-a-binary-search-tree) |
+| [0897-increasing-order-search-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0897-increasing-order-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -284,6 +286,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0543-diameter-of-binary-tree) |
+| [0897-increasing-order-search-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0897-increasing-order-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -294,6 +297,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0700-search-in-a-binary-search-tree) |
+| [0897-increasing-order-search-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0897-increasing-order-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -308,4 +312,5 @@
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0700-search-in-a-binary-search-tree) |
+| [0897-increasing-order-search-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0897-increasing-order-search-tree) |
 <!---LeetCode Topics End-->
