@@ -40,6 +40,7 @@
 | [0875-koko-eating-bananas](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0904-fruit-into-baskets) |
+| [0912-sort-an-array](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0912-sort-an-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -71,6 +72,7 @@
 | [0455-assign-cookies](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0455-assign-cookies) |
 | [0853-car-fleet](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0853-car-fleet) |
 | [0881-boats-to-save-people](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0881-boats-to-save-people) |
+| [0912-sort-an-array](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0912-sort-an-array) |
 ## String
 |  |
 | ------- |
@@ -130,6 +132,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0053-maximum-subarray) |
+| [0912-sort-an-array](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0912-sort-an-array) |
 ## Math
 |  |
 | ------- |
@@ -338,4 +341,24 @@
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
