@@ -42,6 +42,7 @@
 | [0881-boats-to-save-people](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0912-sort-an-array) |
+| [0994-rotting-oranges](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -267,6 +268,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0074-search-a-2d-matrix) |
+| [0994-rotting-oranges](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0994-rotting-oranges) |
 ## Quicksort
 |  |
 | ------- |
@@ -327,6 +329,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0994-rotting-oranges](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0994-rotting-oranges) |
 ## DP on Trees
 |  |
 | ------- |
