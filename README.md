@@ -31,6 +31,7 @@
 | [0377-combination-sum-iv](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0377-combination-sum-iv) |
 | [0455-assign-cookies](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0496-next-greater-element-i) |
+| [0542-01-matrix](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0560-subarray-sum-equals-k) |
 | [0622-design-circular-queue](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0622-design-circular-queue) |
 | [0704-binary-search](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0704-binary-search) |
@@ -99,6 +100,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0377-combination-sum-iv](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0377-combination-sum-iv) |
 | [0509-fibonacci-number](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0542-01-matrix) |
 ## Queue
 |  |
 | ------- |
@@ -269,6 +271,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0074-search-a-2d-matrix) |
+| [0542-01-matrix](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0994-rotting-oranges) |
 ## Quicksort
@@ -332,6 +335,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0542-01-matrix](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0994-rotting-oranges) |
 ## DP on Trees
