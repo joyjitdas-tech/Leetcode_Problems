@@ -57,6 +57,7 @@
 | [0001-two-sum](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0049-group-anagrams) |
+| [0127-word-ladder](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0142-linked-list-cycle-ii) |
 | [0205-isomorphic-strings](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0205-isomorphic-strings) |
@@ -87,6 +88,7 @@
 | [0020-valid-parentheses](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0125-valid-palindrome) |
+| [0127-word-ladder](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0127-word-ladder) |
 | [0205-isomorphic-strings](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0344-reverse-string) |
@@ -339,6 +341,7 @@
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0127-word-ladder](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0130-surrounded-regions) |
 | [0404-sum-of-left-leaves](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0530-minimum-absolute-difference-in-bst) |
@@ -399,4 +402,8 @@
 | ------- |
 | [0130-surrounded-regions](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0130-surrounded-regions) |
 | [1020-number-of-enclaves](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1020-number-of-enclaves) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
