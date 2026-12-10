@@ -51,6 +51,7 @@
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1020-number-of-enclaves](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1020-number-of-enclaves) |
 | [1046-last-stone-weight](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1046-last-stone-weight) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
@@ -286,6 +287,7 @@
 | [0733-flood-fill](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Quicksort
 |  |
 | ------- |
@@ -364,6 +366,7 @@
 | [0802-find-eventual-safe-states](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1091-shortest-path-in-binary-matrix) |
 ## DP on Trees
 |  |
 | ------- |
