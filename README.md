@@ -53,6 +53,7 @@
 | [1046-last-stone-weight](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1046-last-stone-weight) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1631-path-with-minimum-effort](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1631-path-with-minimum-effort) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
@@ -186,6 +187,7 @@
 | [0875-koko-eating-bananas](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1631-path-with-minimum-effort](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1631-path-with-minimum-effort) |
 ## Linked List
 |  |
 | ------- |
@@ -288,6 +290,7 @@
 | [0994-rotting-oranges](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1631-path-with-minimum-effort) |
 ## Quicksort
 |  |
 | ------- |
@@ -332,6 +335,7 @@
 | [0802-find-eventual-safe-states](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0802-find-eventual-safe-states) |
 | [0897-increasing-order-search-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0897-increasing-order-search-tree) |
 | [1020-number-of-enclaves](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1631-path-with-minimum-effort) |
 ## Binary Tree
 |  |
 | ------- |
@@ -367,6 +371,7 @@
 | [0994-rotting-oranges](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1631-path-with-minimum-effort) |
 ## DP on Trees
 |  |
 | ------- |
@@ -396,6 +401,7 @@
 | [0703-kth-largest-element-in-a-stream](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0912-sort-an-array](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1046-last-stone-weight) |
+| [1631-path-with-minimum-effort](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1631-path-with-minimum-effort) |
 ## Merge Sort
 |  |
 | ------- |
@@ -423,6 +429,7 @@
 | [0200-number-of-islands](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0200-number-of-islands) |
 | [0785-is-graph-bipartite](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1631-path-with-minimum-effort) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -459,4 +466,8 @@
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0802-find-eventual-safe-states) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1631-path-with-minimum-effort](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
