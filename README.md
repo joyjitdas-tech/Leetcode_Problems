@@ -111,6 +111,7 @@
 | [0377-combination-sum-iv](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0377-combination-sum-iv) |
 | [0509-fibonacci-number](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0542-01-matrix) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Queue
 |  |
 | ------- |
@@ -332,6 +333,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0543-diameter-of-binary-tree) |
 | [0733-flood-fill](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0802-find-eventual-safe-states) |
 | [0897-increasing-order-search-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0897-increasing-order-search-tree) |
 | [1020-number-of-enclaves](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1020-number-of-enclaves) |
@@ -367,6 +369,7 @@
 | [0542-01-matrix](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1020-number-of-enclaves) |
@@ -399,6 +402,7 @@
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0912-sort-an-array](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1046-last-stone-weight) |
 | [1631-path-with-minimum-effort](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1631-path-with-minimum-effort) |
@@ -440,6 +444,7 @@
 | ------- |
 | [0207-course-schedule](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0207-course-schedule) |
 | [0785-is-graph-bipartite](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0802-find-eventual-safe-states) |
 ## Graph Coloring
 |  |
@@ -470,4 +475,8 @@
 |  |
 | ------- |
 | [1631-path-with-minimum-effort](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1631-path-with-minimum-effort) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
