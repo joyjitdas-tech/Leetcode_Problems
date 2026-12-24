@@ -99,6 +99,7 @@
 | [0127-word-ladder](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0127-word-ladder) |
 | [0205-isomorphic-strings](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0424-longest-repeating-character-replacement) |
@@ -273,6 +274,7 @@
 | [0077-combinations](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0078-subsets) |
 | [0126-word-ladder-ii](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0126-word-ladder-ii) |
+| [0257-binary-tree-paths](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0257-binary-tree-paths) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -316,6 +318,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0257-binary-tree-paths](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0543-diameter-of-binary-tree) |
@@ -334,6 +337,7 @@
 | [0207-course-schedule](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0207-course-schedule) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0257-binary-tree-paths](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0543-diameter-of-binary-tree) |
@@ -354,6 +358,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0257-binary-tree-paths](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0543-diameter-of-binary-tree) |
