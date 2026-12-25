@@ -112,6 +112,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0377-combination-sum-iv](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0377-combination-sum-iv) |
+| [0397-integer-replacement](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0397-integer-replacement) |
 | [0509-fibonacci-number](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -171,6 +172,7 @@
 | [0045-jump-game-ii](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0134-gas-station) |
+| [0397-integer-replacement](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0397-integer-replacement) |
 | [0455-assign-cookies](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0881-boats-to-save-people) |
@@ -263,6 +265,7 @@
 ## Memoization
 |  |
 | ------- |
+| [0397-integer-replacement](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0397-integer-replacement) |
 | [0509-fibonacci-number](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0509-fibonacci-number) |
 ## Backtracking
 |  |
@@ -280,6 +283,7 @@
 | ------- |
 | [0078-subsets](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0078-subsets) |
 | [0342-power-of-four](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0342-power-of-four) |
+| [0397-integer-replacement](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0397-integer-replacement) |
 ## Sliding Window
 |  |
 | ------- |
