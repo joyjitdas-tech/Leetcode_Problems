@@ -57,6 +57,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1631-path-with-minimum-effort](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/1631-path-with-minimum-effort) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3842-toggle-light-bulbs](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -75,6 +76,7 @@
 | [0496-next-greater-element-i](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0904-fruit-into-baskets) |
+| [3842-toggle-light-bulbs](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -88,6 +90,7 @@
 | [0853-car-fleet](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0853-car-fleet) |
 | [0881-boats-to-save-people](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0912-sort-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -151,6 +154,7 @@
 | ------- |
 | [0735-asteroid-collision](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/0735-asteroid-collision) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3842-toggle-light-bulbs](https://github.com/joyjitdas-tech/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
